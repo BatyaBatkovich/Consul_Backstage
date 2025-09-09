@@ -1,0 +1,1 @@
+{"rsync":{"/vagrant-qemu":{"guestpath":"/vagrant-qemu","hostpath":"/home/lucas/Consul_Backstage","disabled":false,"__vagrantfile":true,"owner":"vagrant","group":"vagrant"}}}
